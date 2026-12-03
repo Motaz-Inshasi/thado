@@ -191,6 +191,7 @@ section.in::before{transform:scaleX(1)}
 .price{font-size:clamp(2.8rem,4.4vw,3.6rem);font-weight:200;letter-spacing:-.03em;margin:14px 0 4px;line-height:1.1;color:var(--accent-hi)}
 .price small{font-size:.95rem;color:var(--muted);font-weight:300;letter-spacing:0}
 .plan ul{list-style:none;padding:0;margin:30px 0 36px;flex:1}
+.plan-note{margin:10px 0 -10px;font-size:.82rem;line-height:1.65;color:var(--muted)}
 .plan li{padding:13px 0;border-top:1px solid var(--line);display:flex;gap:14px;align-items:center;font-size:.95rem}
 .plan li::before{content:"";flex:none;width:6px;height:6px;background:var(--accent)}
 .plan .btn{justify-content:center}
